@@ -1,0 +1,1 @@
+# In general you can use the command module avail to show you the list of available software and their versions. Sometimes there are other software packages installed which aren't listed via the modules system; if you're curious you can look around in /opt/apps to see if you can find what you're looking for.
